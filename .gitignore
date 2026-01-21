@@ -1,52 +1,30 @@
-# Prerequisites
-*.d
-
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
+/bin
+/lib
+*~
 *.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
+*.cache
+*.DS_Store
+*.egg-info
 *.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+*.gch
+*.lib
+*.o
+*.pyc
+*.so
+*.swp
+.eggs
+.idea
+Makefile
+lib*.pc
+.project
+.python-version
+.tox
+.cproject
+.vscode
+build
+_build
+CMakeLists.txt.user
+/VersionInfo*.cmake
+Testing
+/.vs
+/CMakeSettings.json
